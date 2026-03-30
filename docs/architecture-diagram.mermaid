@@ -1,0 +1,34 @@
+```mermaid
+graph TD
+    A[Frontend - React App] --> B[Backend API - Express.js]
+    B --> C[(MongoDB Database)]
+    B --> D[Notification Worker]
+    D --> C
+    D --> E[Push Notification Service]
+    D --> F[Email Service]
+    A --> G[Service Worker]
+    G --> H[Push Notifications]
+    
+    subgraph Client
+        A
+        G
+        H
+    end
+    
+    subgraph Server
+        B
+        C
+        D
+        E
+        F
+    end
+    
+    style A fill:#FFE4B5,stroke:#333
+    style B fill:#87CEEB,stroke:#333
+    style C fill:#98FB98,stroke:#333
+    style D fill:#FFB6C1,stroke:#333
+    style E fill:#DDA0DD,stroke:#333
+    style F fill:#DDA0DD,stroke:#333
+    style G fill:#FFE4B5,stroke:#333
+    style H fill:#FFE4B5,stroke:#333
+```
